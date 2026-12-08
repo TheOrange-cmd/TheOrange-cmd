@@ -9,7 +9,4 @@ Some things I've worked on:
 - On-board obstacle detection for a drone using a CNN compressed and 
   deployed via ONNX2C onto embedded hardware
 
-Currently looking for a thesis project in perception, autonomous systems, 
-or human-robot interaction.
-
 [LinkedIn](https://www.linkedin.com/in/daniel-rugge-882369239/)
